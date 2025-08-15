@@ -1,0 +1,6 @@
+langchain-gemini
+python-dotenv
+langgraph
+google-generativeai
+langchain-core
+langchain-community
